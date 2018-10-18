@@ -6,7 +6,7 @@
 
 Durante o planejamento da sprint foram criadas 2 User Story.
 
-Durante o Planning Poker discutiu sobre o tempo para a realização da segundaUser Story.
+Durante o Planning Poker discutiu sobre o tempo para a realização da segunda User Story.
 
 Os votos foram:
 
